@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { styleButton, styleInput } from '$lib/styles';
+	import { styleButton, styleH3, styleInput } from '$lib/styles';
 </script>
 
-<label for="addressLine1" class="block font-nikkyou text-2xl text-text">Street Address</label>
+<label for="addressLine1" class="{styleH3} mt-4 block">Street Address</label>
 <input
 	placeholder="1234 Main St (Line 1)"
 	type="text"
@@ -20,7 +20,7 @@
 	autocomplete="shipping address-level4 webauthn"
 	class="{styleInput} mt-1 w-full font-jua"
 />
-<label for="zipCode" class="mt-4 block font-nikkyou text-2xl text-text">Zip Code</label>
+<label for="zipCode" class="{styleH3} mt-4 block">Zip Code</label>
 <input
 	placeholder="10001"
 	type="text"
@@ -30,7 +30,7 @@
 	required
 	class="{styleInput} w-full font-jua"
 />
-<label for="city" class="mt-4 block font-nikkyou text-2xl text-text">City</label>
+<label for="city" class="{styleH3} mt-4 block">City</label>
 <input
 	placeholder="Paris"
 	type="text"
@@ -40,7 +40,7 @@
 	required
 	class="{styleInput} w-full font-jua"
 />
-<label for="state" class="mt-4 block font-nikkyou text-2xl text-text">State / Province</label>
+<label for="state" class="{styleH3} mt-4 block">State / Province</label>
 <input
 	placeholder="Washington"
 	type="text"
@@ -50,7 +50,7 @@
 	required
 	class="{styleInput} w-full font-jua"
 />
-<label for="country" class="mt-4 block font-nikkyou text-2xl text-text">Country / Region</label>
+<label for="country" class="{styleH3} mt-4 block">Country / Region</label>
 <input
 	placeholder="Canada"
 	type="text"
@@ -60,7 +60,7 @@
 	required
 	class="{styleInput} w-full font-jua"
 />
-<label for="email" class="mt-4 block font-nikkyou text-2xl text-text">Email</label>
+<label for="email" class="{styleH3} mt-4 block">Email</label>
 <input
 	placeholder="me@hack.club"
 	type="text"
@@ -70,7 +70,7 @@
 	required
 	class="{styleInput} w-full font-jua"
 />
-<label for="fullName" class="mt-4 block font-nikkyou text-2xl text-text">Full Name</label>
+<label for="fullName" class="{styleH3} mt-4 block">Full Name</label>
 <input
 	placeholder="Orpheus Club"
 	type="text"
@@ -80,4 +80,4 @@
 	required
 	class="{styleInput} w-full font-jua"
 />
-<input type="submit" class="{styleButton} mt-8 block w-full bg-primary" value="Place Order" />
+<input type="submit" class="{styleButton} mt-8 block w-full" value="Place Order" />
